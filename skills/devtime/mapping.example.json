@@ -1,5 +1,4 @@
 [
-  { "match": "revenium",     "project_id": 48433560, "task_id": 0, "label": "Revenium" },
-  { "match": "dev916/gnn",   "project_id": 47331435, "task_id": 0, "label": "ghostnn.ai" },
-  { "match": "dev916/fenzi", "project_id": 43214004, "task_id": 0, "label": "FDSA" }
+  { "match": "myclient",          "project_id": 12345678, "task_id": 0, "label": "My Client" },
+  { "match": "myorg/some-product", "project_id": 23456789, "task_id": 0, "label": "Some Product" }
 ]

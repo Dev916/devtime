@@ -34,7 +34,7 @@ step.
 **Claude session logs:** `~/.claude/projects/<encoded>/*.jsonl`. Each line is a
 JSON event; relevant fields (verified present):
 - `timestamp` — ISO-8601 UTC (e.g. `2026-06-30T02:58:07.088Z`)
-- `cwd` — exact working directory (e.g. `/Users/webmech/dev/dev916/gnn`, incl. worktree paths like `…/gnn/.worktrees/nexus-city`)
+- `cwd` — exact working directory (e.g. `/Users/<you>/dev/<org>/<project>`, incl. worktree paths like `…/<project>/.worktrees/<name>`)
 - `gitBranch` — branch active at that event
 
 **Git:** for each mapped folder that is a git repo, commit **author dates** and
